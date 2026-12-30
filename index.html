@@ -1,0 +1,1227 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Вікторія Боярчук — ріелтор у Києві</title>
+  <meta name="description" content="Вікторія Боярчук — ріелтор у Києві. Продаж квартир і будинків, підбір нерухомості під ваш запит, оренда. Телефон, Telegram, Viber та актуальні об'єкти.">
+  <meta name="theme-color" content="#1f302c">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="uk_UA">
+  <meta property="og:title" content="Вікторія Боярчук — ріелтор у Києві">
+  <meta property="og:description" content="Продаж, підбір і оренда нерухомості в Києві. Зателефонуйте або напишіть у Telegram/Viber.">
+  <meta property="og:url" content="https://viktoria-boyarchuk.github.io/">
+  <meta property="og:image" content="https://viktoria-boyarchuk.github.io/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Вікторія Боярчук, ріелтор у Києві">
+  <link rel="canonical" href="https://viktoria-boyarchuk.github.io/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Favicon: монограма «ВБ» у SVG -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231f302c'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia,serif' font-size='28' fill='%23e9dcc4'%3EВБ%3C/text%3E%3C/svg%3E">
+
+  <!-- Шрифти: 2 сімейства з кирилицею -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap&subset=cyrillic" rel="stylesheet">
+
+  <style>
+    :root {
+      --paper: #f7f3ec;
+      --paper-2: #efe8dc;
+      --card: #fffdf9;
+      --ink: #1d2826;          /* основний текст: ~14:1 на --paper */
+      --ink-soft: #4a5552;     /* другорядний текст: ~7:1 */
+      --line: #e2d9c9;
+      --green: #2c4740;        /* основна кнопка: білий текст ~10:1 */
+      --green-deep: #1f302c;
+      --brass: #7a5c33;        /* акцентний текст: ~5.6:1 на --paper */
+      --brass-soft: #c9ae84;
+      --radius: 18px;
+      --shadow: 0 1px 2px rgba(29,40,38,.06), 0 8px 24px -12px rgba(29,40,38,.18);
+      --serif: "Playfair Display", Georgia, "Times New Roman", serif;
+      --sans: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      font-size: 16px;
+      line-height: 1.5;
+      color: var(--ink);
+      background: var(--paper);
+      -webkit-font-smoothing: antialiased;
+    }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; }
+    a:focus-visible, summary:focus-visible, button:focus-visible {
+      outline: 3px solid var(--brass);
+      outline-offset: 3px;
+    }
+
+    /* ---------- Колонка ---------- */
+    .page {
+      max-width: 480px;
+      margin: 0 auto;
+      padding: 40px 20px 32px;
+      background: var(--paper);
+      min-height: 100vh;
+      position: relative;
+    }
+
+    /* Десктоп: та сама колонка на темному «топографічному» тлі (лінії як течія Дніпра) */
+    @media (min-width: 600px) {
+      body {
+        background-color: var(--green-deep);
+        background-image:
+          radial-gradient(ellipse at 50% 0%, rgba(201,174,132,.18), transparent 60%),
+          url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600' viewBox='0 0 600 600'%3E%3Cg fill='none' stroke='%23c9ae84' stroke-opacity='.10' stroke-width='1.2'%3E%3Cpath d='M-20 80 C 120 20, 220 160, 360 100 S 560 40, 640 120'/%3E%3Cpath d='M-20 130 C 120 70, 220 210, 360 150 S 560 90, 640 170'/%3E%3Cpath d='M-20 180 C 120 120, 220 260, 360 200 S 560 140, 640 220'/%3E%3Cpath d='M-20 330 C 100 290, 240 400, 380 340 S 560 280, 640 360'/%3E%3Cpath d='M-20 380 C 100 340, 240 450, 380 390 S 560 330, 640 410'/%3E%3Cpath d='M-20 520 C 140 480, 220 590, 380 530 S 560 470, 640 550'/%3E%3C/g%3E%3C/svg%3E");
+        background-attachment: fixed;
+        padding: 48px 16px;
+      }
+      .page {
+        min-height: auto;
+        border-radius: 28px;
+        padding: 48px 28px 32px;
+        box-shadow: 0 30px 80px -30px rgba(0,0,0,.55);
+      }
+    }
+
+    /* ---------- Шапка ---------- */
+    .hero { text-align: center; }
+    .avatar {
+      position: relative;
+      width: 128px; height: 128px;
+      margin: 0 auto 20px;
+      border-radius: 50%;
+      padding: 4px;
+      background: conic-gradient(from 210deg, var(--brass-soft), #e9dcc4, var(--brass-soft));
+    }
+    .avatar__inner {
+      position: relative;
+      width: 100%; height: 100%;
+      border-radius: 50%;
+      overflow: hidden;
+      background: var(--green);
+      border: 3px solid var(--paper);
+      display: grid; place-items: center;
+    }
+    .avatar__initials {
+      font-family: var(--serif);
+      font-size: 40px;
+      letter-spacing: .02em;
+      color: #e9dcc4;
+    }
+    .avatar img {
+      position: absolute; inset: 0;
+      width: 100%; height: 100%;
+      object-fit: cover;
+    }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 12px; font-weight: 600;
+      letter-spacing: .14em; text-transform: uppercase;
+      color: var(--brass);
+      margin: 0 0 10px;
+    }
+    .eyebrow::before, .eyebrow::after {
+      content: ""; width: 18px; height: 1px; background: var(--brass-soft);
+    }
+    h1 {
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: clamp(30px, 8.5vw, 38px);
+      line-height: 1.1;
+      letter-spacing: -.01em;
+      margin: 0 0 12px;
+    }
+    .tagline {
+      font-family: var(--serif);
+      font-style: italic;
+      font-size: 18px;
+      line-height: 1.45;
+      color: var(--ink-soft);
+      margin: 0 auto;
+      max-width: 30ch;
+    }
+
+    /* ---------- Компанія ---------- */
+    .company {
+      display: inline-flex; align-items: center; gap: 8px;
+      min-height: 48px;
+      margin-top: 16px;
+      padding: 8px 16px 8px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: var(--card);
+      text-decoration: none;
+      font-size: 14px;
+      transition: border-color .2s ease, transform .2s ease;
+    }
+    .company:hover { border-color: var(--brass-soft); transform: translateY(-1px); }
+    .company__label { color: var(--ink-soft); }
+    .company__name { font-weight: 700; letter-spacing: .12em; color: var(--green); }
+    .company svg { width: 14px; height: 14px; color: var(--brass); }
+
+    /* ---------- Соцмережі ---------- */
+    .socials {
+      display: flex; justify-content: center; gap: 12px;
+      list-style: none; padding: 0; margin: 22px 0 28px;
+    }
+    .socials a {
+      width: 48px; height: 48px;
+      display: grid; place-items: center;
+      border-radius: 50%;
+      color: var(--ink);
+      border: 1px solid var(--line);
+      background: var(--card);
+      transition: transform .2s ease, background-color .2s ease, color .2s ease, border-color .2s ease;
+    }
+    .socials a:hover { background: var(--green); color: #fff; border-color: var(--green); transform: translateY(-2px); }
+    .socials svg { width: 22px; height: 22px; }
+
+    /* ---------- Кнопки дії ---------- */
+    .actions { display: grid; gap: 10px; }
+    .btn {
+      display: flex; align-items: center; justify-content: center; gap: 10px;
+      min-height: 56px;
+      padding: 14px 20px;
+      border-radius: 999px;
+      font: 600 16px/1.2 var(--sans);
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform .2s ease, background-color .2s ease, box-shadow .2s ease, border-color .2s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .btn svg { width: 20px; height: 20px; flex: none; }
+    .btn:active { transform: scale(.98); }
+    .btn--primary {
+      background: var(--green); color: #fff;
+      box-shadow: 0 10px 24px -12px rgba(44,71,64,.8);
+    }
+    .btn--primary:hover { background: var(--green-deep); }
+    .btn--primary small { font-weight: 500; opacity: .85; font-size: 14px; }
+    .btn--ghost {
+      background: transparent; color: var(--ink);
+      border-color: #cfc3ad;
+    }
+    .btn--ghost:hover { background: var(--card); border-color: var(--brass-soft); }
+
+    /* Розкривна кнопка Telegram/Viber (працює без JS) */
+    .msg { border-radius: 28px; }
+    .msg summary { list-style: none; }
+    .msg summary::-webkit-details-marker { display: none; }
+    .msg .chev { transition: transform .25s ease; width: 16px; height: 16px; }
+    .msg[open] .chev { transform: rotate(180deg); }
+    .msg__options {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 10px;
+      margin-top: 10px;
+    }
+    .msg__options a {
+      display: flex; align-items: center; justify-content: center; gap: 8px;
+      min-height: 52px; border-radius: 14px;
+      background: var(--card); border: 1px solid var(--line);
+      text-decoration: none; font-weight: 600;
+      transition: border-color .2s ease, transform .2s ease;
+    }
+    .msg__options a:hover { border-color: var(--brass-soft); transform: translateY(-1px); }
+    .msg__options svg { width: 20px; height: 20px; }
+
+    /* ---------- Секції ---------- */
+    section { margin-top: 40px; }
+    .section-title {
+      display: flex; align-items: center; gap: 12px;
+      font-size: 12px; font-weight: 700;
+      letter-spacing: .14em; text-transform: uppercase;
+      color: var(--brass);
+      margin: 0 0 14px;
+    }
+    .section-title::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+
+    /* ---------- Картки-посилання ---------- */
+    .links { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+    .link-card {
+      display: flex; align-items: center; gap: 14px;
+      min-height: 72px;
+      padding: 14px 16px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      text-decoration: none;
+      box-shadow: var(--shadow);
+      transition: transform .22s ease, border-color .22s ease, box-shadow .22s ease;
+    }
+    .link-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--brass-soft);
+      box-shadow: 0 1px 2px rgba(29,40,38,.06), 0 16px 32px -16px rgba(29,40,38,.28);
+    }
+    .link-card__icon {
+      flex: none;
+      width: 44px; height: 44px;
+      display: grid; place-items: center;
+      border-radius: 12px;
+      background: var(--paper-2);
+      color: var(--green);
+    }
+    .link-card__icon svg { width: 22px; height: 22px; }
+    .link-card__text { flex: 1; min-width: 0; }
+    .link-card__title { display: block; font-weight: 700; font-size: 16px; line-height: 1.3; }
+    .link-card__desc { display: block; font-size: 14px; color: var(--ink-soft); margin-top: 2px; }
+    .link-card__arrow {
+      flex: none; width: 18px; height: 18px; color: var(--brass);
+      transition: transform .22s ease;
+    }
+    .link-card:hover .link-card__arrow { transform: translateX(3px); }
+
+    /* ---------- Картка об'єкта ---------- */
+    /* Стрічка об'єктів: гортається вбік, наступна картка трохи визирає */
+    .listings {
+      position: relative;
+      display: flex; gap: 12px;
+      overflow-x: auto; overflow-y: hidden;
+      scroll-snap-type: x mandatory;
+      overscroll-behavior-x: contain;
+      scrollbar-width: none;
+      margin: 0 -20px; padding: 4px 20px 16px;
+      scroll-padding: 0 20px;
+    }
+    .listings::-webkit-scrollbar { display: none; }
+    @media (min-width: 600px) { .listings { margin: 0 -28px; padding: 4px 28px 16px; scroll-padding: 0 28px; } }
+    .listings > .listing { flex: 0 0 88%; scroll-snap-align: start; display: flex; flex-direction: column; }
+    .listings > .listing:only-child { flex-basis: 100%; }
+    .strip-nav { display: flex; justify-content: center; gap: 0; margin-top: -4px; }
+    .strip-nav:empty { display: none; }
+    .strip-nav button {
+      width: 36px; height: 36px; padding: 0; border: 0; background: none; cursor: pointer;
+      display: grid; place-items: center;
+    }
+    .strip-nav button::before {
+      content: ""; width: 8px; height: 8px; border-radius: 999px;
+      background: var(--line); transition: width .25s ease, background-color .25s ease;
+    }
+    .strip-nav button[aria-current="true"]::before { width: 22px; background: var(--green); }
+    .listing {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+    .listing__media {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      background: linear-gradient(180deg, #dfe6e0 0%, #c9d6cf 55%, #9fb5ad 100%);
+      overflow: hidden;
+    }
+    /* Слайдер фото: свайп на телефоні, стрілки на десктопі */
+    .slider__track {
+      display: flex; height: 100%;
+      overflow-x: auto; overflow-y: hidden;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      overscroll-behavior-x: contain;
+      scrollbar-width: none;
+    }
+    .slider__track::-webkit-scrollbar { display: none; }
+    .slider__track:focus-visible { outline: 3px solid var(--brass); outline-offset: -3px; }
+    .slider__track img {
+      flex: 0 0 100%; width: 100%; height: 100%;
+      object-fit: cover;
+      scroll-snap-align: start; scroll-snap-stop: always;
+    }
+    .slider__btn {
+      position: absolute; top: 50%; transform: translateY(-50%);
+      width: 48px; height: 48px; border-radius: 50%;
+      display: grid; place-items: center;
+      border: 0; padding: 0; cursor: pointer;
+      background: rgba(255,253,249,.9); color: var(--ink);
+      box-shadow: 0 4px 14px -6px rgba(0,0,0,.4);
+      transition: background-color .2s ease, opacity .2s ease;
+    }
+    .slider__btn:hover { background: #fff; }
+    .slider__btn svg { width: 22px; height: 22px; }
+    .slider__btn--prev { left: 10px; }
+    .slider__btn--prev svg { transform: rotate(90deg); }
+    .slider__btn--next { right: 10px; }
+    .slider__btn--next svg { transform: rotate(-90deg); }
+    .slider__count {
+      position: absolute; right: 12px; bottom: 12px;
+      padding: 4px 10px; border-radius: 999px;
+      background: rgba(29,40,38,.72); color: #fff;
+      font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums;
+    }
+    .slider__count:empty, .no-js .slider__btn { display: none; }
+    /* Тонка смужка-таймер до наступного фото */
+    .slider__progress {
+      position: absolute; left: 0; bottom: 0; height: 3px; width: 100%;
+      background: var(--brass-soft);
+      transform: scaleX(0); transform-origin: left;
+      pointer-events: none;
+    }
+    .slider__progress.is-running { animation: slider-progress linear forwards; }
+    @keyframes slider-progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    .listing__badge {
+      position: absolute; top: 12px; left: 12px;
+      padding: 6px 12px; border-radius: 999px;
+      background: rgba(255,253,249,.94);
+      font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+      color: var(--green);
+    }
+    .listing__body { padding: 18px 18px 20px; flex: 1; display: flex; flex-direction: column; }
+    .listing__facts { margin: -2px 0 8px; font-size: 14px; font-weight: 600; color: var(--brass); }
+    .listing__actions { margin-top: auto; display: grid; gap: 8px; }
+    .listing__title {
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: 22px; line-height: 1.25;
+      margin: 0 0 8px;
+    }
+    .listing__addr {
+      display: flex; gap: 6px; align-items: flex-start;
+      font-size: 14px; color: var(--ink-soft); margin: 0 0 16px;
+    }
+    .listing__addr svg { flex: none; width: 16px; height: 16px; margin-top: 2px; color: var(--brass); }
+    .listing__meta {
+      display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
+      padding: 12px 0 16px; margin-bottom: 4px;
+      border-top: 1px dashed var(--line);
+    }
+    .listing__meta span { font-size: 13px; color: var(--ink-soft); }
+    .listing__price { font-weight: 700; font-size: 18px; }
+
+    /* ---------- Швидкий запит ---------- */
+    .lead { margin: 0 0 14px; font-size: 15px; color: var(--ink-soft); }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip {
+      display: inline-flex; align-items: center;
+      min-height: 48px; padding: 10px 18px;
+      border-radius: 999px;
+      background: var(--card); border: 1px solid var(--line);
+      font-weight: 600; font-size: 15px; text-decoration: none;
+      box-shadow: var(--shadow);
+      transition: transform .2s ease, border-color .2s ease, background-color .2s ease, color .2s ease;
+    }
+    .chip:hover { border-color: var(--green); background: var(--green); color: #fff; transform: translateY(-1px); }
+
+    /* ---------- Як я працюю ---------- */
+    .steps { list-style: none; margin: 0; padding: 0; position: relative; }
+    .steps::before {
+      content: ""; position: absolute; left: 21px; top: 22px; bottom: 22px;
+      border-left: 1px dashed var(--brass-soft);
+    }
+    .step { position: relative; display: grid; grid-template-columns: 44px 1fr; gap: 14px; padding: 8px 0; }
+    .step__num {
+      width: 44px; height: 44px; border-radius: 50%;
+      display: grid; place-items: center;
+      background: var(--paper); border: 1px solid var(--brass-soft);
+      font-family: var(--serif); font-size: 20px; color: var(--brass);
+      position: relative;
+    }
+    .step h3 { margin: 4px 0 2px; font-size: 16px; font-weight: 700; }
+    .step p { margin: 0; font-size: 15px; color: var(--ink-soft); }
+
+    /* ---------- Про мене ---------- */
+    .about {
+      padding: 20px; border-radius: var(--radius);
+      background: var(--card); border: 1px solid var(--line); box-shadow: var(--shadow);
+    }
+    .about__head { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+    .about__photo { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; border: 2px solid var(--brass-soft); }
+    .about__name { margin: 0; font-family: var(--serif); font-size: 20px; }
+    .about__role { margin: 2px 0 0; font-size: 14px; color: var(--ink-soft); }
+    .about__role a { color: var(--green); font-weight: 700; letter-spacing: .06em; }
+    .about__text {
+      margin: 0; font-family: var(--serif); font-style: italic; font-size: 17px; line-height: 1.55;
+      padding-left: 14px; border-left: 2px solid var(--brass-soft);
+    }
+
+    /* ---------- Послуги ---------- */
+    .services { list-style: none; padding: 0; margin: 0; display: grid; gap: 2px; }
+    .service {
+      display: grid; grid-template-columns: 44px 1fr; gap: 14px; align-items: start;
+      padding: 14px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .service:last-child { border-bottom: 0; }
+    .service__icon {
+      width: 44px; height: 44px; border-radius: 50%;
+      display: grid; place-items: center;
+      border: 1px solid var(--brass-soft); color: var(--brass);
+    }
+    .service__icon svg { width: 20px; height: 20px; }
+    .service h3 { margin: 2px 0 4px; font-size: 16px; font-weight: 700; }
+    .service p { margin: 0; font-size: 15px; color: var(--ink-soft); }
+
+    /* ---------- Фінальний заклик ---------- */
+    .cta {
+      margin-top: 40px;
+      padding: 28px 20px 22px;
+      border-radius: 24px;
+      background: var(--green-deep);
+      color: #f3ece0;
+      text-align: center;
+      position: relative; overflow: hidden;
+    }
+    .cta::before {
+      content: ""; position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='200' viewBox='0 0 400 200'%3E%3Cg fill='none' stroke='%23c9ae84' stroke-opacity='.18'%3E%3Cpath d='M-10 140 C 80 100, 160 180, 240 140 S 360 100, 420 150'/%3E%3Cpath d='M-10 165 C 80 125, 160 205, 240 165 S 360 125, 420 175'/%3E%3C/g%3E%3C/svg%3E") center bottom / cover no-repeat;
+      pointer-events: none;
+    }
+    .cta > * { position: relative; }
+    .cta h2 {
+      font-family: var(--serif); font-weight: 500;
+      font-size: 24px; line-height: 1.25; margin: 0 0 8px;
+    }
+    .cta p { margin: 0 0 20px; color: #d9cfbe; font-size: 15px; }
+    .cta .btn--primary { background: #e9dcc4; color: var(--green-deep); box-shadow: none; }
+    .cta .btn--primary:hover { background: #fff; }
+    /* М'яка «пульсація» кнопки дзвінка, коли людина дочитала до кінця */
+    .cta .btn--primary { position: relative; }
+    .cta .btn--primary.is-pulsing::after {
+      content: ""; position: absolute; inset: 0; border-radius: inherit;
+      box-shadow: 0 0 0 0 rgba(233,220,196,.7);
+      animation: cta-pulse 3s ease-out infinite;
+      pointer-events: none;
+    }
+    @keyframes cta-pulse {
+      0% { box-shadow: 0 0 0 0 rgba(233,220,196,.7); }
+      40%, 100% { box-shadow: 0 0 0 14px rgba(233,220,196,0); }
+    }
+
+    /* ---------- Шторка з повідомленням ---------- */
+    .sheet {
+      width: min(480px, 100%); max-width: 100%;
+      margin: auto auto 0; padding: 0;
+      border: 0; border-radius: 24px 24px 0 0;
+      background: var(--paper); color: var(--ink);
+      box-shadow: 0 -20px 60px -20px rgba(0,0,0,.45);
+    }
+    @media (min-width: 600px) { .sheet { margin: auto; border-radius: 24px; } }
+    .sheet::backdrop { background: rgba(20,30,28,.55); }
+    .sheet[open] { animation: sheet-in .28s cubic-bezier(.2,.8,.2,1); }
+    @keyframes sheet-in { from { transform: translateY(40px); opacity: 0; } }
+    .sheet__inner { position: relative; padding: 24px 20px max(20px, env(safe-area-inset-bottom)); }
+    .sheet__close {
+      position: absolute; top: 10px; right: 10px;
+      width: 48px; height: 48px; border: 0; border-radius: 50%;
+      background: transparent; color: var(--ink-soft); cursor: pointer;
+      display: grid; place-items: center;
+    }
+    .sheet__close svg { width: 20px; height: 20px; }
+    .sheet__title { margin: 0 48px 6px 0; font-family: var(--serif); font-weight: 500; font-size: 24px; }
+    .sheet__hint { margin: 0 0 12px; font-size: 14px; color: var(--ink-soft); }
+    .sheet__msg {
+      margin: 0 0 16px; padding: 14px 16px;
+      background: var(--card); border: 1px solid var(--line); border-radius: 16px 16px 16px 4px;
+      font-size: 15px;
+    }
+    .sheet__options { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .sheet__call {
+      display: block; margin-top: 14px; padding: 12px 0 4px;
+      text-align: center; font-size: 14px; color: var(--ink-soft); text-decoration: none;
+    }
+    .cta__phone { display: block; margin-top: 12px; font-size: 14px; color: #d9cfbe; letter-spacing: .03em; }
+
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--ink-soft);
+      margin-top: 28px;
+    }
+
+    /* ---------- Плаваюча кнопка дзвінка (мобільні) ---------- */
+    .sticky-call {
+      position: fixed; left: 50%; bottom: max(16px, env(safe-area-inset-bottom));
+      transform: translate(-50%, 140%);
+      width: calc(100% - 32px); max-width: 440px;
+      z-index: 10;
+      transition: transform .35s cubic-bezier(.2,.8,.2,1);
+    }
+    .sticky-call.is-visible { transform: translate(-50%, 0); }
+    .sticky-call .btn { box-shadow: 0 16px 36px -12px rgba(0,0,0,.45); }
+
+    /* ---------- Поява при прокрутці ---------- */
+    .reveal { opacity: 0; transform: translateY(12px); transition: opacity .6s ease, transform .6s ease; }
+    .reveal.is-in { opacity: 1; transform: none; }
+    .no-js .reveal { opacity: 1; transform: none; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .cta .btn--primary.is-pulsing::after { display: none; }
+      *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+
+    .visually-hidden {
+      position: absolute !important; width: 1px; height: 1px; overflow: hidden;
+      clip: rect(0 0 0 0); white-space: nowrap;
+    }
+  </style>
+
+  <!-- ============ АНАЛІТИКА (Google Analytics 4) ============
+       Measurement ID — у GA_ID нижче. Якщо поле очистити, аналітика вимкнеться.
+       Події, які рахуються: call, telegram, viber, viewing_request, quick_request,
+       listing_link, outbound (інші посилання), listing_view (об'єкт показався на екрані). -->
+  <script>
+    window.GA_ID = 'G-4ST5W1L7GS';
+    if (window.GA_ID) {
+      var s = document.createElement('script');
+      s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + window.GA_ID;
+      document.head.appendChild(s);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag('js', new Date()); gtag('config', window.GA_ID);
+    }
+  </script>
+</head>
+<body class="no-js">
+
+  <!-- SVG-спрайт з іконками -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".9" fill="currentColor" stroke="none"/>
+      </symbol>
+      <symbol id="i-tiktok" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M16.6 5.82A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.69V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z"/>
+      </symbol>
+      <symbol id="i-threads" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M16.2 11.3c-.4-2.5-2-3.8-4.4-3.8-2.3 0-3.9 1.5-3.9 3.7 0 2.1 1.5 3.4 3.4 3.4 2.2 0 3.5-1.5 3.5-4.1v-.4"/>
+        <path d="M14.8 10.4c2.7.3 4.3 1.9 4.3 4.3 0 3.3-2.9 5.3-7.1 5.3-4.7 0-7.6-3.1-7.6-8s2.9-8 7.6-8c3.9 0 6.4 1.9 7.2 5.1"/>
+      </symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/>
+      </symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9 9 0 0 1-3.9-.9L3 20.5l1.5-4.6A8.4 8.4 0 0 1 3 11.5 8.5 8.5 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5z"/>
+      </symbol>
+      <symbol id="i-telegram" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.4-.1-.6-.6-.2L6.5 13.2 1.8 11.7c-1-.3-1-1 .2-1.5l18.5-7.1c.9-.3 1.6.2 1.4 1.2z"/>
+      </symbol>
+      <symbol id="i-viber" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 2.5c5.5 0 8.5 2.4 8.5 8s-3 8-8.5 8c-.8 0-1.6 0-2.3-.2L6 21v-3.4c-1.8-1.2-2.5-3.5-2.5-7.1 0-5.6 3-8 8.5-8z"/>
+        <path d="M9.2 7.6c.4-.3.9-.2 1.1.2l.6 1.2c.2.4.1.8-.2 1l-.4.3c.4 1.1 1.3 2 2.4 2.5l.3-.4c.3-.3.7-.4 1-.2l1.2.6c.4.2.5.7.2 1.1-.6.8-1.5 1.1-2.4.8a7.5 7.5 0 0 1-4.6-4.6c-.3-1 0-1.9.8-2.5z"/>
+      </symbol>
+      <symbol id="i-house" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 10.5 12 3l9 7.5"/><path d="M5 9v11h14V9"/><path d="M10 20v-6h4v6"/>
+      </symbol>
+      <symbol id="i-building" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/><path d="M16 9h2a2 2 0 0 1 2 2v10"/><path d="M3 21h18"/><path d="M8 7h4M8 11h4M8 15h4"/>
+      </symbol>
+      <symbol id="i-tag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/>
+      </symbol>
+      <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>
+      </symbol>
+      <symbol id="i-key" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 9.3-9.3"/><path d="m16 7 3 3"/><path d="m18.5 4.5 2 2"/>
+      </symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>
+      </symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m6 9 6 6 6-6"/>
+      </symbol>
+      <symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>
+      </symbol>
+      <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <path d="M6 6l12 12M18 6 6 18"/>
+      </symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <main class="page">
+
+    <!-- ============ 1. ШАПКА ============ -->
+    <header class="hero">
+      <div class="avatar">
+        <div class="avatar__inner">
+          <!-- Фото: photo.jpg поруч з index.html (квадратне). Якщо файлу немає, показується монограма. -->
+          <span class="avatar__initials" aria-hidden="true">ВБ</span>
+          <img src="photo.jpg" alt="Вікторія Боярчук" width="480" height="480" onerror="this.remove()">
+        </div>
+      </div>
+
+      <p class="eyebrow">Ріелтор у Києві</p>
+      <h1>Вікторія Боярчук</h1>
+
+      <p class="tagline">Спокійно і чесно — від першого перегляду до ключів</p>
+
+      <a class="company" href="https://primes.rieltor.ua/" target="_blank" rel="noopener">
+        <span class="company__label">Спеціаліст з продажу квартир</span>
+        <span class="company__name">PRIMES</span>
+        <svg aria-hidden="true"><use href="#i-arrow"/></svg>
+      </a>
+    </header>
+
+    <!-- ============ 2. СОЦМЕРЕЖІ ============ -->
+    <ul class="socials" aria-label="Соцмережі">
+      <li><a href="https://www.instagram.com/victoria_panchenko02" target="_blank" rel="noopener" aria-label="Instagram"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+      <li><a href="https://www.tiktok.com/@_vvvvv_1_" target="_blank" rel="noopener" aria-label="TikTok"><svg aria-hidden="true"><use href="#i-tiktok"/></svg></a></li>
+      <li><a href="https://www.threads.com/@victoria_" target="_blank" rel="noopener" aria-label="Threads"><svg aria-hidden="true"><use href="#i-threads"/></svg></a></li>
+    </ul>
+
+    <!-- ============ 3. ГОЛОВНІ ДІЇ ============ -->
+    <div class="actions" id="top-actions">
+      <a class="btn btn--primary" href="tel:+380955425848">
+        <svg aria-hidden="true"><use href="#i-phone"/></svg>
+        Зателефонувати
+      </a>
+
+      <details class="msg">
+        <summary class="btn btn--ghost">
+          <svg aria-hidden="true"><use href="#i-chat"/></svg>
+          Написати в Telegram / Viber
+          <svg class="chev" aria-hidden="true"><use href="#i-chevron"/></svg>
+        </summary>
+        <div class="msg__options">
+          <a href="https://t.me/Victoria_PN" target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="#i-telegram"/></svg> Telegram
+          </a>
+          <a href="viber://chat?number=%2B380955425848">
+            <svg aria-hidden="true"><use href="#i-viber"/></svg> Viber
+          </a>
+        </div>
+      </details>
+    </div>
+
+    <!-- ============ 4. ПОСИЛАННЯ ============ -->
+    <section aria-labelledby="links-title" class="reveal">
+      <h2 class="section-title" id="links-title">Де мене знайти</h2>
+      <ul class="links">
+        <li>
+          <a class="link-card" href="https://0955425848.rieltor.ua" target="_blank" rel="noopener">
+            <span class="link-card__icon"><svg aria-hidden="true"><use href="#i-house"/></svg></span>
+            <span class="link-card__text">
+              <span class="link-card__title">Мої оголошення на Rieltor.ua</span>
+              <span class="link-card__desc">Усі актуальні об'єкти в одному місці</span>
+            </span>
+            <svg class="link-card__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="link-card" href="https://primes.rieltor.ua/" target="_blank" rel="noopener">
+            <span class="link-card__icon"><svg aria-hidden="true"><use href="#i-building"/></svg></span>
+            <span class="link-card__text">
+              <span class="link-card__title">PRIMES</span>
+              <span class="link-card__desc">Компанія, у якій я працюю</span>
+            </span>
+            <svg class="link-card__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="link-card" href="https://www.olx.ua/d/uk/obyavlenie/vidova-na-dnpro-2-km-kvartira-70m2-zhk-park-stoun-obolon-vul-volodimira-vasyuka-2-d-ID11DEby.html" target="_blank" rel="noopener">
+            <span class="link-card__icon"><svg aria-hidden="true"><use href="#i-tag"/></svg></span>
+            <span class="link-card__text">
+              <span class="link-card__title">Оголошення на OLX</span>
+              <span class="link-card__desc">Квартира 70 м² з видом на Дніпро, Оболонь</span>
+            </span>
+            <svg class="link-card__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="link-card" href="https://www.instagram.com/victoria_panchenko02" target="_blank" rel="noopener">
+            <span class="link-card__icon"><svg aria-hidden="true"><use href="#i-instagram"/></svg></span>
+            <span class="link-card__text">
+              <span class="link-card__title">Instagram</span>
+              <span class="link-card__desc">Нові об'єкти, перегляди та сторіс</span>
+            </span>
+            <svg class="link-card__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="link-card" href="https://www.tiktok.com/@_vvvvv_1_" target="_blank" rel="noopener">
+            <span class="link-card__icon"><svg aria-hidden="true"><use href="#i-tiktok"/></svg></span>
+            <span class="link-card__text">
+              <span class="link-card__title">TikTok</span>
+              <span class="link-card__desc">Короткі відеоогляди квартир</span>
+            </span>
+            <svg class="link-card__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="link-card" href="https://www.threads.com/@victoria_" target="_blank" rel="noopener">
+            <span class="link-card__icon"><svg aria-hidden="true"><use href="#i-threads"/></svg></span>
+            <span class="link-card__text">
+              <span class="link-card__title">Threads</span>
+              <span class="link-card__desc">Думки та поради про нерухомість</span>
+            </span>
+            <svg class="link-card__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============ 5. АКТУАЛЬНІ ОБ'ЄКТИ (стрічка, гортається вбік) ============ -->
+    <section aria-labelledby="listings-title" class="reveal">
+      <h2 class="section-title" id="listings-title">Актуальні об'єкти</h2>
+
+      <!--
+        ↓↓↓ Щоб додати об'єкт: скопіюйте будь-який блок <article class="listing"> … </article> ↓↓↓
+        і змініть: фото (теги <img>), позначку, назву, коротко про об'єкт, адресу, ціну,
+        посилання «Дивитись» і текст повідомлення в data-ask / ?text= кнопки «Хочу на перегляд».
+        Фото — в окрему папку, напр. img/nazva-obyekta/01.jpg (горизонтальні, 4:3).
+        Крапки-перемикачі під стрічкою з'являться самі.
+      -->
+      <div class="listings" data-strip>
+        <article class="listing" data-track-view="Квартира 70 м² з видом на Дніпро, ЖК Парк Стоун">
+          <div class="listing__media slider" data-slider>
+            <div class="slider__track" tabindex="0" role="group" aria-roledescription="слайдер" aria-label="Фото: Квартира в ЖК Парк Стоун">
+              <img src="img/park-stoun/01.jpg" alt="Квартира в ЖК Парк Стоун, фото 1" width="960" height="720">
+              <img src="img/park-stoun/02.jpg" alt="Квартира в ЖК Парк Стоун, фото 2" width="960" height="720" loading="lazy">
+              <img src="img/park-stoun/03.jpg" alt="Квартира в ЖК Парк Стоун, фото 3" width="960" height="720" loading="lazy">
+              <img src="img/park-stoun/04.jpg" alt="Квартира в ЖК Парк Стоун, фото 4" width="960" height="720" loading="lazy">
+              <img src="img/park-stoun/05.jpg" alt="Квартира в ЖК Парк Стоун, фото 5" width="960" height="720" loading="lazy">
+              <img src="img/park-stoun/06.jpg" alt="Квартира в ЖК Парк Стоун, фото 6" width="960" height="720" loading="lazy">
+              <img src="img/park-stoun/07.jpg" alt="Квартира в ЖК Парк Стоун, фото 7" width="960" height="720" loading="lazy">
+            </div>
+            <button class="slider__btn slider__btn--prev" type="button" aria-label="Попереднє фото"><svg aria-hidden="true"><use href="#i-chevron"/></svg></button>
+            <button class="slider__btn slider__btn--next" type="button" aria-label="Наступне фото"><svg aria-hidden="true"><use href="#i-chevron"/></svg></button>
+            <span class="slider__count" aria-live="polite"></span>
+            <span class="slider__progress" aria-hidden="true"></span>
+            <span class="listing__badge">Продаж</span>
+          </div>
+          <div class="listing__body">
+            <h3 class="listing__title">Квартира 70 м² з видом на Дніпро, ЖК Парк Стоун</h3>
+            <p class="listing__facts">70 м² · вид на Дніпро</p>
+            <p class="listing__addr">
+              <svg aria-hidden="true"><use href="#i-pin"/></svg>
+              Оболонь, вул. Володимира Васюка, 2-Д
+            </p>
+            <div class="listing__meta">
+              <span>Ціна</span>
+              <strong class="listing__price">138&nbsp;000&nbsp;$</strong>
+            </div>
+            <div class="listing__actions">
+              <a class="btn btn--primary" href="https://t.me/Victoria_PN?text=%D0%94%D0%BE%D0%B1%D1%80%D0%B8%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C%2C%20%D0%92%D1%96%D0%BA%D1%82%D0%BE%D1%80%D1%96%D1%94%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%B4%D0%B8%D0%B2%D0%B8%D1%82%D0%B8%D1%81%D1%8C%20%D0%BA%D0%B2%D0%B0%D1%80%D1%82%D0%B8%D1%80%D1%83%2070%20%D0%BC%C2%B2%20%D1%83%20%D0%96%D0%9A%20%D0%9F%D0%B0%D1%80%D0%BA%20%D0%A1%D1%82%D0%BE%D1%83%D0%BD%20%28%D0%9E%D0%B1%D0%BE%D0%BB%D0%BE%D0%BD%D1%8C%2C%20%D0%B2%D1%83%D0%BB.%20%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D0%B0%20%D0%92%D0%B0%D1%81%D1%8E%D0%BA%D0%B0%2C%202-%D0%94%29.%20%D0%9A%D0%BE%D0%BB%D0%B8%20%D0%BC%D0%BE%D0%B6%D0%BD%D0%B0%20%D0%B4%D0%BE%D0%BC%D0%BE%D0%B2%D0%B8%D1%82%D0%B8%D1%81%D1%8C%20%D0%BF%D1%80%D0%BE%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B3%D0%BB%D1%8F%D0%B4%3F" target="_blank" rel="noopener"
+                 data-ask="Добрий день, Вікторіє! Хочу подивитись квартиру 70 м² у ЖК Парк Стоун (Оболонь, вул. Володимира Васюка, 2-Д). Коли можна домовитись про перегляд?" data-track="viewing_request">
+                <svg aria-hidden="true"><use href="#i-eye"/></svg>
+                Хочу на перегляд
+              </a>
+              <a class="btn btn--ghost" href="https://www.olx.ua/d/uk/obyavlenie/vidova-na-dnpro-2-km-kvartira-70m2-zhk-park-stoun-obolon-vul-volodimira-vasyuka-2-d-ID11DEby.html" target="_blank" rel="noopener" data-track="listing_link">
+                Дивитись
+                <svg aria-hidden="true"><use href="#i-arrow"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+        <article class="listing" data-track-view="Будинок 163 м² біля хвойного лісу, КМ PROцвіт Village">
+          <div class="listing__media slider" data-slider>
+            <div class="slider__track" tabindex="0" role="group" aria-roledescription="слайдер" aria-label="Фото: Будинок у КМ PROцвіт Village">
+              <img src="img/protsiv/01.jpg" alt="Будинок у КМ PROцвіт Village, фото 1" width="960" height="720" loading="lazy">
+              <img src="img/protsiv/02.jpg" alt="Будинок у КМ PROцвіт Village, фото 2" width="960" height="720" loading="lazy">
+              <img src="img/protsiv/03.jpg" alt="Будинок у КМ PROцвіт Village, фото 3" width="960" height="720" loading="lazy">
+              <img src="img/protsiv/04.jpg" alt="Будинок у КМ PROцвіт Village, фото 4" width="960" height="720" loading="lazy">
+              <img src="img/protsiv/05.jpg" alt="Будинок у КМ PROцвіт Village, фото 5" width="960" height="720" loading="lazy">
+              <img src="img/protsiv/06.jpg" alt="Будинок у КМ PROцвіт Village, фото 6" width="960" height="720" loading="lazy">
+              <img src="img/protsiv/07.jpg" alt="Будинок у КМ PROцвіт Village, фото 7" width="960" height="720" loading="lazy">
+            </div>
+            <button class="slider__btn slider__btn--prev" type="button" aria-label="Попереднє фото"><svg aria-hidden="true"><use href="#i-chevron"/></svg></button>
+            <button class="slider__btn slider__btn--next" type="button" aria-label="Наступне фото"><svg aria-hidden="true"><use href="#i-chevron"/></svg></button>
+            <span class="slider__count" aria-live="polite"></span>
+            <span class="slider__progress" aria-hidden="true"></span>
+            <span class="listing__badge">Продаж</span>
+          </div>
+          <div class="listing__body">
+            <h3 class="listing__title">Будинок 163 м² біля хвойного лісу, КМ PROцвіт Village</h3>
+            <p class="listing__facts">163 м² · 4 спальні · 2 поверхи · ділянка 10 соток</p>
+            <p class="listing__addr">
+              <svg aria-hidden="true"><use href="#i-pin"/></svg>
+              с. Проців, вул. Травнева (Бориспільський р-н)
+            </p>
+            <div class="listing__meta">
+              <span>Ціна</span>
+              <strong class="listing__price">244&nbsp;500&nbsp;$</strong>
+            </div>
+            <div class="listing__actions">
+              <a class="btn btn--primary" href="https://t.me/Victoria_PN?text=%D0%94%D0%BE%D0%B1%D1%80%D0%B8%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C%2C%20%D0%92%D1%96%D0%BA%D1%82%D0%BE%D1%80%D1%96%D1%94%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%B4%D0%B8%D0%B2%D0%B8%D1%82%D0%B8%D1%81%D1%8C%20%D0%B1%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA%20163%20%D0%BC%C2%B2%20%D1%83%20%D0%9A%D0%9C%20PRO%D1%86%D0%B2%D1%96%D1%82%20Village%20%28%D1%81.%20%D0%9F%D1%80%D0%BE%D1%86%D1%96%D0%B2%29.%20%D0%9A%D0%BE%D0%BB%D0%B8%20%D0%BC%D0%BE%D0%B6%D0%BD%D0%B0%20%D0%B4%D0%BE%D0%BC%D0%BE%D0%B2%D0%B8%D1%82%D0%B8%D1%81%D1%8C%20%D0%BF%D1%80%D0%BE%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B3%D0%BB%D1%8F%D0%B4%3F" target="_blank" rel="noopener"
+                 data-ask="Добрий день, Вікторіє! Хочу подивитись будинок 163 м² у КМ PROцвіт Village (с. Проців). Коли можна домовитись про перегляд?" data-track="viewing_request">
+                <svg aria-hidden="true"><use href="#i-eye"/></svg>
+                Хочу на перегляд
+              </a>
+              <a class="btn btn--ghost" href="https://rieltor.ua/protsev/houses-sale/view/13211881/" target="_blank" rel="noopener" data-track="listing_link">
+                Дивитись
+                <svg aria-hidden="true"><use href="#i-arrow"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+        <article class="listing" data-track-view="Будинок 670 м² з басейном і виходом до озера">
+          <div class="listing__media slider" data-slider>
+            <div class="slider__track" tabindex="0" role="group" aria-roledescription="слайдер" aria-label="Фото: Будинок у с. Підгірці">
+              <img src="img/pidhirtsi/01.jpg" alt="Будинок у с. Підгірці, фото 1" width="960" height="720" loading="lazy">
+              <img src="img/pidhirtsi/02.jpg" alt="Будинок у с. Підгірці, фото 2" width="960" height="720" loading="lazy">
+              <img src="img/pidhirtsi/03.jpg" alt="Будинок у с. Підгірці, фото 3" width="960" height="720" loading="lazy">
+              <img src="img/pidhirtsi/04.jpg" alt="Будинок у с. Підгірці, фото 4" width="960" height="720" loading="lazy">
+              <img src="img/pidhirtsi/05.jpg" alt="Будинок у с. Підгірці, фото 5" width="960" height="720" loading="lazy">
+              <img src="img/pidhirtsi/06.jpg" alt="Будинок у с. Підгірці, фото 6" width="960" height="720" loading="lazy">
+              <img src="img/pidhirtsi/07.jpg" alt="Будинок у с. Підгірці, фото 7" width="960" height="720" loading="lazy">
+            </div>
+            <button class="slider__btn slider__btn--prev" type="button" aria-label="Попереднє фото"><svg aria-hidden="true"><use href="#i-chevron"/></svg></button>
+            <button class="slider__btn slider__btn--next" type="button" aria-label="Наступне фото"><svg aria-hidden="true"><use href="#i-chevron"/></svg></button>
+            <span class="slider__count" aria-live="polite"></span>
+            <span class="slider__progress" aria-hidden="true"></span>
+            <span class="listing__badge">Продаж</span>
+          </div>
+          <div class="listing__body">
+            <h3 class="listing__title">Будинок 670 м² з басейном і виходом до озера</h3>
+            <p class="listing__facts">670 м² · 2 поверхи · ділянка 25 соток · басейн</p>
+            <p class="listing__addr">
+              <svg aria-hidden="true"><use href="#i-pin"/></svg>
+              с. Підгірці, вул. Київська
+            </p>
+            <div class="listing__meta">
+              <span>Ціна</span>
+              <strong class="listing__price">799&nbsp;000&nbsp;$</strong>
+            </div>
+            <div class="listing__actions">
+              <a class="btn btn--primary" href="https://t.me/Victoria_PN?text=%D0%94%D0%BE%D0%B1%D1%80%D0%B8%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C%2C%20%D0%92%D1%96%D0%BA%D1%82%D0%BE%D1%80%D1%96%D1%94%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%B4%D0%B8%D0%B2%D0%B8%D1%82%D0%B8%D1%81%D1%8C%20%D0%B1%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA%20670%20%D0%BC%C2%B2%20%D0%B7%20%D0%B1%D0%B0%D1%81%D0%B5%D0%B9%D0%BD%D0%BE%D0%BC%20%D1%83%20%D1%81.%20%D0%9F%D1%96%D0%B4%D0%B3%D1%96%D1%80%D1%86%D1%96.%20%D0%9A%D0%BE%D0%BB%D0%B8%20%D0%BC%D0%BE%D0%B6%D0%BD%D0%B0%20%D0%B4%D0%BE%D0%BC%D0%BE%D0%B2%D0%B8%D1%82%D0%B8%D1%81%D1%8C%20%D0%BF%D1%80%D0%BE%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B3%D0%BB%D1%8F%D0%B4%3F" target="_blank" rel="noopener"
+                 data-ask="Добрий день, Вікторіє! Хочу подивитись будинок 670 м² з басейном у с. Підгірці. Коли можна домовитись про перегляд?" data-track="viewing_request">
+                <svg aria-hidden="true"><use href="#i-eye"/></svg>
+                Хочу на перегляд
+              </a>
+              <a class="btn btn--ghost" href="https://rieltor.ua/podgortsy/houses-sale/view/13211841/" target="_blank" rel="noopener" data-track="listing_link">
+                Дивитись
+                <svg aria-hidden="true"><use href="#i-arrow"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="strip-nav" data-strip-nav aria-label="Перемикання об'єктів"></div>
+    </section>
+
+    <!-- ============ ШВИДКИЙ ЗАПИТ ============ -->
+    <section aria-labelledby="ask-title" class="reveal">
+      <h2 class="section-title" id="ask-title">Що шукаєте?</h2>
+      <p class="lead">Оберіть варіант — повідомлення для мене вже буде готове, лишиться тільки надіслати.</p>
+      <div class="chips">
+        <a class="chip" href="https://t.me/Victoria_PN?text=%D0%94%D0%BE%D0%B1%D1%80%D0%B8%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C%2C%20%D0%92%D1%96%D0%BA%D1%82%D0%BE%D1%80%D1%96%D1%94%21%20%D0%A8%D1%83%D0%BA%D0%B0%D1%8E%20%D0%BA%D0%B2%D0%B0%D1%80%D1%82%D0%B8%D1%80%D1%83%20%D0%B2%20%D0%9A%D0%B8%D1%94%D0%B2%D1%96.%20%D0%94%D0%BE%D0%BF%D0%BE%D0%BC%D0%BE%D0%B6%D0%B5%D1%82%D0%B5%20%D0%B7%20%D0%BF%D1%96%D0%B4%D0%B1%D0%BE%D1%80%D0%BE%D0%BC%3F" target="_blank" rel="noopener" data-ask="Добрий день, Вікторіє! Шукаю квартиру в Києві. Допоможете з підбором?" data-track="quick_request">Квартира в Києві</a>
+        <a class="chip" href="https://t.me/Victoria_PN?text=%D0%94%D0%BE%D0%B1%D1%80%D0%B8%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C%2C%20%D0%92%D1%96%D0%BA%D1%82%D0%BE%D1%80%D1%96%D1%94%21%20%D0%A8%D1%83%D0%BA%D0%B0%D1%8E%20%D0%B1%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA%20%D0%BF%D1%96%D0%B4%20%D0%9A%D0%B8%D1%94%D0%B2%D0%BE%D0%BC.%20%D0%94%D0%BE%D0%BF%D0%BE%D0%BC%D0%BE%D0%B6%D0%B5%D1%82%D0%B5%20%D0%B7%20%D0%BF%D1%96%D0%B4%D0%B1%D0%BE%D1%80%D0%BE%D0%BC%3F" target="_blank" rel="noopener" data-ask="Добрий день, Вікторіє! Шукаю будинок під Києвом. Допоможете з підбором?" data-track="quick_request">Будинок під Києвом</a>
+        <a class="chip" href="https://t.me/Victoria_PN?text=%D0%94%D0%BE%D0%B1%D1%80%D0%B8%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C%2C%20%D0%92%D1%96%D0%BA%D1%82%D0%BE%D1%80%D1%96%D1%94%21%20%D0%A6%D1%96%D0%BA%D0%B0%D0%B2%D0%BB%D1%8F%D1%82%D1%8C%20%D0%BA%D0%B2%D0%B0%D1%80%D1%82%D0%B8%D1%80%D0%B8%20%D0%B2%20%D0%BD%D0%BE%D0%B2%D0%BE%D0%B1%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%D1%85.%20%D0%94%D0%BE%D0%BF%D0%BE%D0%BC%D0%BE%D0%B6%D0%B5%D1%82%D0%B5%20%D0%B7%20%D0%BF%D1%96%D0%B4%D0%B1%D0%BE%D1%80%D0%BE%D0%BC%3F" target="_blank" rel="noopener" data-ask="Добрий день, Вікторіє! Цікавлять квартири в новобудовах. Допоможете з підбором?" data-track="quick_request">Новобудова</a>
+        <a class="chip" href="https://t.me/Victoria_PN?text=%D0%94%D0%BE%D0%B1%D1%80%D0%B8%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C%2C%20%D0%92%D1%96%D0%BA%D1%82%D0%BE%D1%80%D1%96%D1%94%21%20%D0%A8%D1%83%D0%BA%D0%B0%D1%8E%20%D0%B6%D0%B8%D1%82%D0%BB%D0%BE%20%D0%B2%20%D0%BE%D1%80%D0%B5%D0%BD%D0%B4%D1%83.%20%D0%94%D0%BE%D0%BF%D0%BE%D0%BC%D0%BE%D0%B6%D0%B5%D1%82%D0%B5%3F" target="_blank" rel="noopener" data-ask="Добрий день, Вікторіє! Шукаю житло в оренду. Допоможете?" data-track="quick_request">Оренда</a>
+        <a class="chip" href="https://t.me/Victoria_PN?text=%D0%94%D0%BE%D0%B1%D1%80%D0%B8%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C%2C%20%D0%92%D1%96%D0%BA%D1%82%D0%BE%D1%80%D1%96%D1%94%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D1%80%D0%BE%D0%B4%D0%B0%D1%82%D0%B8%20%D1%81%D0%B2%D0%BE%D1%8E%20%D0%BD%D0%B5%D1%80%D1%83%D1%85%D0%BE%D0%BC%D1%96%D1%81%D1%82%D1%8C.%20%D0%9C%D0%BE%D0%B6%D0%B5%D0%BC%D0%BE%20%D0%BE%D0%B1%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D0%B8%3F" target="_blank" rel="noopener" data-ask="Добрий день, Вікторіє! Хочу продати свою нерухомість. Можемо обговорити?" data-track="quick_request">Хочу продати житло</a>
+        <a class="chip" href="https://t.me/Victoria_PN?text=%D0%94%D0%BE%D0%B1%D1%80%D0%B8%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C%2C%20%D0%92%D1%96%D0%BA%D1%82%D0%BE%D1%80%D1%96%D1%94%21%20%D0%9C%D0%B0%D1%8E%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%82%D0%B0%D0%BD%D0%BD%D1%8F%20%D1%89%D0%BE%D0%B4%D0%BE%20%D0%BD%D0%B5%D1%80%D1%83%D1%85%D0%BE%D0%BC%D0%BE%D1%81%D1%82%D1%96%3A%20" target="_blank" rel="noopener" data-ask="Добрий день, Вікторіє! Маю запитання щодо нерухомості: " data-track="quick_request">Інше питання</a>
+      </div>
+    </section>
+
+    <!-- ============ 6. ПОСЛУГИ ============ -->
+    <section aria-labelledby="services-title" class="reveal">
+      <h2 class="section-title" id="services-title">Чим можу допомогти</h2>
+      <ul class="services">
+        <li class="service">
+          <span class="service__icon"><svg aria-hidden="true"><use href="#i-house"/></svg></span>
+          <div>
+            <h3>Продаж квартир і будинків</h3>
+            <p>Допоможу підготувати об'єкт, гідно його показати й супроводжу угоду до підписання.</p>
+          </div>
+        </li>
+        <li class="service">
+          <span class="service__icon"><svg aria-hidden="true"><use href="#i-search"/></svg></span>
+          <div>
+            <h3>Підбір під ваш запит</h3>
+            <p>Розкажіть, що шукаєте, — я відберу варіанти, що справді вам підходять, і організую перегляди.</p>
+          </div>
+        </li>
+        <li class="service">
+          <span class="service__icon"><svg aria-hidden="true"><use href="#i-key"/></svg></span>
+          <div>
+            <h3>Оренда</h3>
+            <p>Пошук орендарів для власників і житла для тих, хто орендує.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============ ЯК Я ПРАЦЮЮ ============ -->
+    <!-- TODO: за потреби відредагуйте назви й описи кроків -->
+    <section aria-labelledby="steps-title" class="reveal">
+      <h2 class="section-title" id="steps-title">Як я працюю</h2>
+      <ol class="steps">
+        <li class="step">
+          <span class="step__num" aria-hidden="true">1</span>
+          <div><h3>Знайомство</h3><p>Дзвінок або повідомлення: обговорюємо ваш запит, бюджет і терміни.</p></div>
+        </li>
+        <li class="step">
+          <span class="step__num" aria-hidden="true">2</span>
+          <div><h3>Підбір</h3><p>Відбираю варіанти, що відповідають запиту, і надсилаю їх вам.</p></div>
+        </li>
+        <li class="step">
+          <span class="step__num" aria-hidden="true">3</span>
+          <div><h3>Перегляди</h3><p>Домовляюсь про покази в зручний для вас час і супроводжую на місці.</p></div>
+        </li>
+        <li class="step">
+          <span class="step__num" aria-hidden="true">4</span>
+          <div><h3>Угода</h3><p>Допомагаю з домовленостями та супроводжую до підписання документів і передачі ключів.</p></div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ ПРО МЕНЕ ============ -->
+    <section aria-labelledby="about-title" class="reveal">
+      <h2 class="section-title" id="about-title">Про мене</h2>
+      <div class="about">
+        <div class="about__head">
+          <img class="about__photo" src="photo.jpg" alt="" width="64" height="64" loading="lazy" onerror="this.remove()">
+          <div>
+            <p class="about__name">Вікторія Боярчук</p>
+            <p class="about__role">Спеціаліст з продажу квартир · <a href="https://primes.rieltor.ua/" target="_blank" rel="noopener">PRIMES</a></p>
+          </div>
+        </div>
+        <!-- TODO: замініть цей текст на 2–3 речення від Вікторії власними словами -->
+        <p class="about__text">Мене звати Вікторія, я ріелтор у Києві й працюю в компанії PRIMES. Допомагаю купувати, продавати та орендувати житло. Для мене важливо, щоб на кожному кроці вам було зрозуміло, що відбувається і навіщо.</p>
+      </div>
+    </section>
+
+    <!-- ============ 7. ФІНАЛЬНИЙ ЗАКЛИК ============ -->
+    <section class="cta reveal" aria-labelledby="cta-title" id="bottom-cta">
+      <h2 id="cta-title">Маєте запитання щодо нерухомості?</h2>
+      <p>Зателефонуйте — обговоримо ваш запит.</p>
+      <a class="btn btn--primary" href="tel:+380955425848">
+        <svg aria-hidden="true"><use href="#i-phone"/></svg>
+        Зателефонувати
+      </a>
+      <a class="cta__phone" href="tel:+380955425848">+380 95 542 58 48</a>
+    </section>
+
+    <footer>© 2026 Вікторія Боярчук · Київ</footer>
+  </main>
+
+  <!-- Шторка з готовим повідомленням: відкривається кнопками «Хочу на перегляд» і швидкими запитами -->
+  <dialog class="sheet" id="ask-sheet" aria-labelledby="sheet-title">
+    <form method="dialog" class="sheet__inner">
+      <button class="sheet__close" value="close" aria-label="Закрити">
+        <svg aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+      <h2 class="sheet__title" id="sheet-title">Написати Вікторії</h2>
+      <p class="sheet__hint">Повідомлення вже готове — оберіть месенджер і надішліть:</p>
+      <p class="sheet__msg" id="sheet-msg"></p>
+      <div class="sheet__options">
+        <a class="btn btn--primary" id="sheet-tg" href="https://t.me/Victoria_PN" target="_blank" rel="noopener">
+          <svg aria-hidden="true"><use href="#i-telegram"/></svg> Telegram
+        </a>
+        <a class="btn btn--ghost" id="sheet-viber" href="viber://chat?number=%2B380955425848">
+          <svg aria-hidden="true"><use href="#i-viber"/></svg> Viber
+        </a>
+      </div>
+      <a class="sheet__call" href="tel:+380955425848">або зателефонуйте: <strong>+380 95 542 58 48</strong></a>
+    </form>
+  </dialog>
+
+  <!-- Плаваюча кнопка дзвінка: з'являється, коли верхня й нижня кнопки поза екраном -->
+  <div class="sticky-call" id="sticky-call" aria-hidden="true">
+    <a class="btn btn--primary" href="tel:+380955425848" tabindex="-1">
+      <svg aria-hidden="true"><use href="#i-phone"/></svg>
+      Зателефонувати
+    </a>
+  </div>
+
+  <script>
+    // Аналітика: безпечна обгортка (працює, лише якщо GA_ID заповнено)
+    function track(name, params) {
+      try { if (window.gtag) gtag('event', name, params || {}); } catch (e) {}
+    }
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest('a');
+      if (!a) return;
+      if (a.hasAttribute('data-ask') && window.HTMLDialogElement) return; // рахує шторка нижче
+      var href = a.getAttribute('href') || '';
+      var label = (a.dataset.ask || a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 100);
+      if (a.dataset.track) track(a.dataset.track, { label: label, url: a.href });
+      else if (href.indexOf('tel:') === 0) track('call', { label: label });
+      else if (href.indexOf('t.me/') > -1) track('telegram', { label: label });
+      else if (href.indexOf('viber:') === 0) track('viber', { label: label });
+      else if (a.target === '_blank') track('outbound', { label: label, url: a.href });
+    });
+
+    // Шторка з готовим повідомленням (Telegram / Viber)
+    (function () {
+      var sheet = document.getElementById('ask-sheet');
+      if (!sheet || typeof sheet.showModal !== 'function') return; // старі браузери — просто відкриється Telegram
+      var msg = document.getElementById('sheet-msg');
+      var tg = document.getElementById('sheet-tg');
+      var viber = document.getElementById('sheet-viber');
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest('[data-ask]');
+        if (!a) return;
+        e.preventDefault();
+        var text = a.dataset.ask;
+        if (a.dataset.track) track(a.dataset.track, { label: text.slice(0, 100) });
+        msg.textContent = text;
+        tg.href = 'https://t.me/Victoria_PN?text=' + encodeURIComponent(text);
+        viber.href = 'viber://chat?number=%2B380955425848&draft=' + encodeURIComponent(text);
+        sheet.showModal();
+      }, true);
+      // Закриття по тапу на затемнений фон
+      sheet.addEventListener('click', function (e) { if (e.target === sheet) sheet.close(); });
+      [tg, viber].forEach(function (el) { el.addEventListener('click', function () { setTimeout(function () { sheet.close(); }, 300); }); });
+    })();
+
+    // Стрічка об'єктів: крапки-перемикачі
+    document.querySelectorAll('[data-strip]').forEach(function (strip) {
+      var cards = Array.prototype.slice.call(strip.querySelectorAll(':scope > .listing'));
+      var nav = strip.parentNode.querySelector('[data-strip-nav]');
+      if (!nav || cards.length < 2) return;
+      var pad = function () { return parseFloat(getComputedStyle(strip).paddingLeft) || 0; };
+      var dots = cards.map(function (card, i) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.setAttribute('aria-label', "Об'єкт " + (i + 1) + ' з ' + cards.length);
+        b.addEventListener('click', function () { strip.scrollTo({ left: card.offsetLeft - pad(), behavior: 'smooth' }); });
+        nav.appendChild(b);
+        return b;
+      });
+      var render = function () {
+        var x = strip.scrollLeft + pad(), best = 0, bestD = Infinity;
+        cards.forEach(function (c, i) { var d = Math.abs(c.offsetLeft - x); if (d < bestD) { bestD = d; best = i; } });
+        // у кінці стрічки — остання картка
+        if (strip.scrollLeft + strip.clientWidth >= strip.scrollWidth - 4) best = cards.length - 1;
+        dots.forEach(function (d, i) { d.setAttribute('aria-current', i === best ? 'true' : 'false'); });
+      };
+      var raf;
+      strip.addEventListener('scroll', function () { cancelAnimationFrame(raf); raf = requestAnimationFrame(render); }, { passive: true });
+      render();
+    });
+
+    // Слайдери фото об'єктів
+    document.querySelectorAll('[data-slider]').forEach(function (root) {
+      var track = root.querySelector('.slider__track');
+      var slides = track.children.length;
+      var count = root.querySelector('.slider__count');
+      var prev = root.querySelector('.slider__btn--prev');
+      var next = root.querySelector('.slider__btn--next');
+      if (slides < 2) { prev.remove(); next.remove(); return; }
+      var current = function () { return Math.round(track.scrollLeft / track.clientWidth); };
+      // Під час плавної прокрутки беремо ціль останнього кліку, щоб швидкі кліки не «губились»
+      var target = 0, lastGo = 0;
+      var base = function () { return Date.now() - lastGo < 700 ? target : current(); };
+      var go = function (i) {
+        var wrap = i < 0 || i >= slides; // з першого на останнє й навпаки — без довгої прокрутки
+        target = (i + slides) % slides; lastGo = Date.now();
+        track.style.scrollBehavior = wrap ? 'auto' : '';
+        track.scrollTo({ left: target * track.clientWidth, behavior: wrap ? 'auto' : 'smooth' });
+      };
+      var render = function () { count.textContent = (current() + 1) + ' / ' + slides; };
+      prev.addEventListener('click', function () { go(base() - 1); });
+      next.addEventListener('click', function () { go(base() + 1); });
+      track.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowLeft') { e.preventDefault(); go(base() - 1); }
+        if (e.key === 'ArrowRight') { e.preventDefault(); go(base() + 1); }
+      });
+      var raf;
+      track.addEventListener('scroll', function () {
+        cancelAnimationFrame(raf); raf = requestAnimationFrame(render);
+      }, { passive: true });
+      render();
+
+      // Автоперемикання: працює, лише коли картка на екрані; пауза, коли людина сама гортає
+      var DELAY = 3500, RESUME_AFTER = 8000;
+      var progress = root.querySelector('.slider__progress');
+      var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var timer = null, resumeT = null, inView = false, hovered = false, held = false;
+      var restartBar = function () {
+        if (!progress) return;
+        progress.classList.remove('is-running'); void progress.offsetWidth;
+        progress.style.animationDuration = DELAY + 'ms';
+        progress.classList.add('is-running');
+      };
+      var stopBar = function () { if (progress) progress.classList.remove('is-running'); };
+      var play = function () {
+        if (timer || held || reduce || !inView || hovered || document.hidden) return;
+        restartBar();
+        timer = setInterval(function () { go(base() + 1); restartBar(); }, DELAY);
+      };
+      var pause = function () { clearInterval(timer); timer = null; stopBar(); };
+      var hold = function () {
+        pause(); held = true; clearTimeout(resumeT);
+        resumeT = setTimeout(function () { held = false; play(); }, RESUME_AFTER);
+      };
+
+      ['pointerdown', 'touchstart', 'wheel', 'keydown', 'click'].forEach(function (ev) {
+        root.addEventListener(ev, hold, { passive: true });
+      });
+      // Наведення мишею (лише на десктопі; на телефоні дотик — це pointerdown вище)
+      root.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') { hovered = true; pause(); } });
+      root.addEventListener('pointerleave', function (e) {
+        if (e.pointerType === 'mouse') { hovered = false; held = false; clearTimeout(resumeT); play(); }
+      });
+      document.addEventListener('visibilitychange', function () { document.hidden ? pause() : play(); });
+
+      if ('IntersectionObserver' in window) {
+        // Трохи заздалегідь довантажуємо всі фото, щоб під час показу не було порожніх кадрів
+        new IntersectionObserver(function (entries, obs) {
+          if (entries[0].isIntersecting) {
+            track.querySelectorAll('img[loading="lazy"]').forEach(function (img) { img.loading = 'eager'; });
+            obs.disconnect();
+          }
+        }, { rootMargin: '400px 0px' }).observe(root);
+
+        new IntersectionObserver(function (entries) {
+          inView = entries[0].isIntersecting;
+          inView ? play() : pause();
+        }, { threshold: 0.6 }).observe(root);
+      }
+    });
+
+    (function () {
+      document.body.classList.remove('no-js');
+      if (!('IntersectionObserver' in window)) {
+        document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('is-in'); });
+        return;
+      }
+
+      // Плавна поява секцій
+      var revealObs = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('is-in'); revealObs.unobserve(e.target); }
+        });
+      }, { rootMargin: '0px 0px -8% 0px' });
+      document.querySelectorAll('.reveal').forEach(function (el) { revealObs.observe(el); });
+
+      // Плаваюча кнопка дзвінка
+      var sticky = document.getElementById('sticky-call');
+      var stickyLink = sticky.querySelector('a');
+      var visible = { top: true, bottom: false };
+      var update = function () {
+        var show = !visible.top && !visible.bottom;
+        sticky.classList.toggle('is-visible', show);
+        sticky.setAttribute('aria-hidden', show ? 'false' : 'true');
+        stickyLink.tabIndex = show ? 0 : -1;
+      };
+      var ctaObs = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          visible[e.target.id === 'top-actions' ? 'top' : 'bottom'] = e.isIntersecting;
+        });
+        update();
+      });
+      ctaObs.observe(document.getElementById('top-actions'));
+      ctaObs.observe(document.getElementById('bottom-cta'));
+
+      // Пульсація кнопки дзвінка внизу, поки фінальний блок на екрані
+      var ctaBtn = document.querySelector('#bottom-cta .btn--primary');
+      new IntersectionObserver(function (entries) {
+        ctaBtn.classList.toggle('is-pulsing', entries[0].isIntersecting);
+      }, { threshold: 0.6 }).observe(document.getElementById('bottom-cta'));
+
+      // Аналітика: який об'єкт людина реально побачила
+      var seen = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { track('listing_view', { label: e.target.dataset.trackView }); seen.unobserve(e.target); }
+        });
+      }, { threshold: 0.4 });
+      document.querySelectorAll('[data-track-view]').forEach(function (el) { seen.observe(el); });
+    })();
+  </script>
+</body>
+</html>
