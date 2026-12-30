@@ -280,122 +280,6 @@
     }
     .link-card:hover .link-card__arrow { transform: translateX(3px); }
 
-    /* ---------- Картка об'єкта ---------- */
-    /* Стрічка об'єктів: гортається вбік, наступна картка трохи визирає */
-    .listings {
-      position: relative;
-      display: flex; gap: 12px;
-      overflow-x: auto; overflow-y: hidden;
-      scroll-snap-type: x mandatory;
-      overscroll-behavior-x: contain;
-      scrollbar-width: none;
-      margin: 0 -20px; padding: 4px 20px 16px;
-      scroll-padding: 0 20px;
-    }
-    .listings::-webkit-scrollbar { display: none; }
-    @media (min-width: 600px) { .listings { margin: 0 -28px; padding: 4px 28px 16px; scroll-padding: 0 28px; } }
-    .listings > .listing { flex: 0 0 88%; scroll-snap-align: start; display: flex; flex-direction: column; }
-    .listings > .listing:only-child { flex-basis: 100%; }
-    .strip-nav { display: flex; justify-content: center; gap: 0; margin-top: -4px; }
-    .strip-nav:empty { display: none; }
-    .strip-nav button {
-      width: 36px; height: 36px; padding: 0; border: 0; background: none; cursor: pointer;
-      display: grid; place-items: center;
-    }
-    .strip-nav button::before {
-      content: ""; width: 8px; height: 8px; border-radius: 999px;
-      background: var(--line); transition: width .25s ease, background-color .25s ease;
-    }
-    .strip-nav button[aria-current="true"]::before { width: 22px; background: var(--green); }
-    .listing {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 22px;
-      overflow: hidden;
-      box-shadow: var(--shadow);
-    }
-    .listing__media {
-      position: relative;
-      aspect-ratio: 4 / 3;
-      background: linear-gradient(180deg, #dfe6e0 0%, #c9d6cf 55%, #9fb5ad 100%);
-      overflow: hidden;
-    }
-    /* Слайдер фото: свайп на телефоні, стрілки на десктопі */
-    .slider__track {
-      display: flex; height: 100%;
-      overflow-x: auto; overflow-y: hidden;
-      scroll-snap-type: x mandatory;
-      scroll-behavior: smooth;
-      overscroll-behavior-x: contain;
-      scrollbar-width: none;
-    }
-    .slider__track::-webkit-scrollbar { display: none; }
-    .slider__track:focus-visible { outline: 3px solid var(--brass); outline-offset: -3px; }
-    .slider__track img {
-      flex: 0 0 100%; width: 100%; height: 100%;
-      object-fit: cover;
-      scroll-snap-align: start; scroll-snap-stop: always;
-    }
-    .slider__btn {
-      position: absolute; top: 50%; transform: translateY(-50%);
-      width: 48px; height: 48px; border-radius: 50%;
-      display: grid; place-items: center;
-      border: 0; padding: 0; cursor: pointer;
-      background: rgba(255,253,249,.9); color: var(--ink);
-      box-shadow: 0 4px 14px -6px rgba(0,0,0,.4);
-      transition: background-color .2s ease, opacity .2s ease;
-    }
-    .slider__btn:hover { background: #fff; }
-    .slider__btn svg { width: 22px; height: 22px; }
-    .slider__btn--prev { left: 10px; }
-    .slider__btn--prev svg { transform: rotate(90deg); }
-    .slider__btn--next { right: 10px; }
-    .slider__btn--next svg { transform: rotate(-90deg); }
-    .slider__count {
-      position: absolute; right: 12px; bottom: 12px;
-      padding: 4px 10px; border-radius: 999px;
-      background: rgba(29,40,38,.72); color: #fff;
-      font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums;
-    }
-    .slider__count:empty, .no-js .slider__btn { display: none; }
-    /* Тонка смужка-таймер до наступного фото */
-    .slider__progress {
-      position: absolute; left: 0; bottom: 0; height: 3px; width: 100%;
-      background: var(--brass-soft);
-      transform: scaleX(0); transform-origin: left;
-      pointer-events: none;
-    }
-    .slider__progress.is-running { animation: slider-progress linear forwards; }
-    @keyframes slider-progress { from { transform: scaleX(0); } to { transform: scaleX(1); } }
-    .listing__badge {
-      position: absolute; top: 12px; left: 12px;
-      padding: 6px 12px; border-radius: 999px;
-      background: rgba(255,253,249,.94);
-      font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
-      color: var(--green);
-    }
-    .listing__body { padding: 18px 18px 20px; flex: 1; display: flex; flex-direction: column; }
-    .listing__facts { margin: -2px 0 8px; font-size: 14px; font-weight: 600; color: var(--brass); }
-    .listing__actions { margin-top: auto; display: grid; gap: 8px; }
-    .listing__title {
-      font-family: var(--serif);
-      font-weight: 500;
-      font-size: 22px; line-height: 1.25;
-      margin: 0 0 8px;
-    }
-    .listing__addr {
-      display: flex; gap: 6px; align-items: flex-start;
-      font-size: 14px; color: var(--ink-soft); margin: 0 0 16px;
-    }
-    .listing__addr svg { flex: none; width: 16px; height: 16px; margin-top: 2px; color: var(--brass); }
-    .listing__meta {
-      display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
-      padding: 12px 0 16px; margin-bottom: 4px;
-      border-top: 1px dashed var(--line);
-    }
-    .listing__meta span { font-size: 13px; color: var(--ink-soft); }
-    .listing__price { font-weight: 700; font-size: 18px; }
-
     /* ---------- Швидкий запит ---------- */
     .lead { margin: 0 0 14px; font-size: 15px; color: var(--ink-soft); }
     .chips { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -566,8 +450,8 @@
 
   <!-- ============ АНАЛІТИКА (Google Analytics 4) ============
        Measurement ID — у GA_ID нижче. Якщо поле очистити, аналітика вимкнеться.
-       Події, які рахуються: call, telegram, viber, viewing_request, quick_request,
-       listing_link, outbound (інші посилання), listing_view (об'єкт показався на екрані). -->
+       Події, які рахуються: call, telegram, viber, quick_request,
+       outbound (інші посилання). -->
   <script>
     window.GA_ID = 'G-4ST5W1L7GS';
     if (window.GA_ID) {
@@ -614,9 +498,6 @@
       <symbol id="i-building" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
         <path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"/><path d="M16 9h2a2 2 0 0 1 2 2v10"/><path d="M3 21h18"/><path d="M8 7h4M8 11h4M8 15h4"/>
       </symbol>
-      <symbol id="i-tag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/>
-      </symbol>
       <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
         <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>
       </symbol>
@@ -629,14 +510,8 @@
       <symbol id="i-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
         <path d="m6 9 6 6 6-6"/>
       </symbol>
-      <symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>
-      </symbol>
       <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
         <path d="M6 6l12 12M18 6 6 18"/>
-      </symbol>
-      <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>
       </symbol>
     </defs>
   </svg>
@@ -698,208 +573,19 @@
 
     <!-- ============ 4. ПОСИЛАННЯ ============ -->
     <section aria-labelledby="links-title" class="reveal">
-      <h2 class="section-title" id="links-title">Де мене знайти</h2>
+      <h2 class="section-title" id="links-title">Мої оголошення</h2>
       <ul class="links">
         <li>
           <a class="link-card" href="https://0955425848.rieltor.ua" target="_blank" rel="noopener">
             <span class="link-card__icon"><svg aria-hidden="true"><use href="#i-house"/></svg></span>
             <span class="link-card__text">
-              <span class="link-card__title">Мої оголошення на Rieltor.ua</span>
+              <span class="link-card__title">Дивитися на Rieltor.ua</span>
               <span class="link-card__desc">Усі актуальні об'єкти в одному місці</span>
             </span>
             <svg class="link-card__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
           </a>
         </li>
-        <li>
-          <a class="link-card" href="https://primes.rieltor.ua/" target="_blank" rel="noopener">
-            <span class="link-card__icon"><svg aria-hidden="true"><use href="#i-building"/></svg></span>
-            <span class="link-card__text">
-              <span class="link-card__title">PRIMES</span>
-              <span class="link-card__desc">Компанія, у якій я працюю</span>
-            </span>
-            <svg class="link-card__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
-          </a>
-        </li>
-        <li>
-          <a class="link-card" href="https://www.olx.ua/d/uk/obyavlenie/vidova-na-dnpro-2-km-kvartira-70m2-zhk-park-stoun-obolon-vul-volodimira-vasyuka-2-d-ID11DEby.html" target="_blank" rel="noopener">
-            <span class="link-card__icon"><svg aria-hidden="true"><use href="#i-tag"/></svg></span>
-            <span class="link-card__text">
-              <span class="link-card__title">Оголошення на OLX</span>
-              <span class="link-card__desc">Квартира 70 м² з видом на Дніпро, Оболонь</span>
-            </span>
-            <svg class="link-card__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
-          </a>
-        </li>
-        <li>
-          <a class="link-card" href="https://www.instagram.com/victoria_panchenko02" target="_blank" rel="noopener">
-            <span class="link-card__icon"><svg aria-hidden="true"><use href="#i-instagram"/></svg></span>
-            <span class="link-card__text">
-              <span class="link-card__title">Instagram</span>
-              <span class="link-card__desc">Нові об'єкти, перегляди та сторіс</span>
-            </span>
-            <svg class="link-card__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
-          </a>
-        </li>
-        <li>
-          <a class="link-card" href="https://www.tiktok.com/@_vvvvv_1_" target="_blank" rel="noopener">
-            <span class="link-card__icon"><svg aria-hidden="true"><use href="#i-tiktok"/></svg></span>
-            <span class="link-card__text">
-              <span class="link-card__title">TikTok</span>
-              <span class="link-card__desc">Короткі відеоогляди квартир</span>
-            </span>
-            <svg class="link-card__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
-          </a>
-        </li>
-        <li>
-          <a class="link-card" href="https://www.threads.com/@victoria_" target="_blank" rel="noopener">
-            <span class="link-card__icon"><svg aria-hidden="true"><use href="#i-threads"/></svg></span>
-            <span class="link-card__text">
-              <span class="link-card__title">Threads</span>
-              <span class="link-card__desc">Думки та поради про нерухомість</span>
-            </span>
-            <svg class="link-card__arrow" aria-hidden="true"><use href="#i-arrow"/></svg>
-          </a>
-        </li>
       </ul>
-    </section>
-
-    <!-- ============ 5. АКТУАЛЬНІ ОБ'ЄКТИ (стрічка, гортається вбік) ============ -->
-    <section aria-labelledby="listings-title" class="reveal">
-      <h2 class="section-title" id="listings-title">Актуальні об'єкти</h2>
-
-      <!--
-        ↓↓↓ Щоб додати об'єкт: скопіюйте будь-який блок <article class="listing"> … </article> ↓↓↓
-        і змініть: фото (теги <img>), позначку, назву, коротко про об'єкт, адресу, ціну,
-        посилання «Дивитись» і текст повідомлення в data-ask / ?text= кнопки «Хочу на перегляд».
-        Фото — в окрему папку, напр. img/nazva-obyekta/01.jpg (горизонтальні, 4:3).
-        Крапки-перемикачі під стрічкою з'являться самі.
-      -->
-      <div class="listings" data-strip>
-        <article class="listing" data-track-view="Квартира 70 м² з видом на Дніпро, ЖК Парк Стоун">
-          <div class="listing__media slider" data-slider>
-            <div class="slider__track" tabindex="0" role="group" aria-roledescription="слайдер" aria-label="Фото: Квартира в ЖК Парк Стоун">
-              <img src="img/park-stoun/01.jpg" alt="Квартира в ЖК Парк Стоун, фото 1" width="960" height="720">
-              <img src="img/park-stoun/02.jpg" alt="Квартира в ЖК Парк Стоун, фото 2" width="960" height="720" loading="lazy">
-              <img src="img/park-stoun/03.jpg" alt="Квартира в ЖК Парк Стоун, фото 3" width="960" height="720" loading="lazy">
-              <img src="img/park-stoun/04.jpg" alt="Квартира в ЖК Парк Стоун, фото 4" width="960" height="720" loading="lazy">
-              <img src="img/park-stoun/05.jpg" alt="Квартира в ЖК Парк Стоун, фото 5" width="960" height="720" loading="lazy">
-              <img src="img/park-stoun/06.jpg" alt="Квартира в ЖК Парк Стоун, фото 6" width="960" height="720" loading="lazy">
-              <img src="img/park-stoun/07.jpg" alt="Квартира в ЖК Парк Стоун, фото 7" width="960" height="720" loading="lazy">
-            </div>
-            <button class="slider__btn slider__btn--prev" type="button" aria-label="Попереднє фото"><svg aria-hidden="true"><use href="#i-chevron"/></svg></button>
-            <button class="slider__btn slider__btn--next" type="button" aria-label="Наступне фото"><svg aria-hidden="true"><use href="#i-chevron"/></svg></button>
-            <span class="slider__count" aria-live="polite"></span>
-            <span class="slider__progress" aria-hidden="true"></span>
-            <span class="listing__badge">Продаж</span>
-          </div>
-          <div class="listing__body">
-            <h3 class="listing__title">Квартира 70 м² з видом на Дніпро, ЖК Парк Стоун</h3>
-            <p class="listing__facts">70 м² · вид на Дніпро</p>
-            <p class="listing__addr">
-              <svg aria-hidden="true"><use href="#i-pin"/></svg>
-              Оболонь, вул. Володимира Васюка, 2-Д
-            </p>
-            <div class="listing__meta">
-              <span>Ціна</span>
-              <strong class="listing__price">138&nbsp;000&nbsp;$</strong>
-            </div>
-            <div class="listing__actions">
-              <a class="btn btn--primary" href="https://t.me/Victoria_PN?text=%D0%94%D0%BE%D0%B1%D1%80%D0%B8%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C%2C%20%D0%92%D1%96%D0%BA%D1%82%D0%BE%D1%80%D1%96%D1%94%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%B4%D0%B8%D0%B2%D0%B8%D1%82%D0%B8%D1%81%D1%8C%20%D0%BA%D0%B2%D0%B0%D1%80%D1%82%D0%B8%D1%80%D1%83%2070%20%D0%BC%C2%B2%20%D1%83%20%D0%96%D0%9A%20%D0%9F%D0%B0%D1%80%D0%BA%20%D0%A1%D1%82%D0%BE%D1%83%D0%BD%20%28%D0%9E%D0%B1%D0%BE%D0%BB%D0%BE%D0%BD%D1%8C%2C%20%D0%B2%D1%83%D0%BB.%20%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D0%B0%20%D0%92%D0%B0%D1%81%D1%8E%D0%BA%D0%B0%2C%202-%D0%94%29.%20%D0%9A%D0%BE%D0%BB%D0%B8%20%D0%BC%D0%BE%D0%B6%D0%BD%D0%B0%20%D0%B4%D0%BE%D0%BC%D0%BE%D0%B2%D0%B8%D1%82%D0%B8%D1%81%D1%8C%20%D0%BF%D1%80%D0%BE%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B3%D0%BB%D1%8F%D0%B4%3F" target="_blank" rel="noopener"
-                 data-ask="Добрий день, Вікторіє! Хочу подивитись квартиру 70 м² у ЖК Парк Стоун (Оболонь, вул. Володимира Васюка, 2-Д). Коли можна домовитись про перегляд?" data-track="viewing_request">
-                <svg aria-hidden="true"><use href="#i-eye"/></svg>
-                Хочу на перегляд
-              </a>
-              <a class="btn btn--ghost" href="https://www.olx.ua/d/uk/obyavlenie/vidova-na-dnpro-2-km-kvartira-70m2-zhk-park-stoun-obolon-vul-volodimira-vasyuka-2-d-ID11DEby.html" target="_blank" rel="noopener" data-track="listing_link">
-                Дивитись
-                <svg aria-hidden="true"><use href="#i-arrow"/></svg>
-              </a>
-            </div>
-          </div>
-        </article>
-        <article class="listing" data-track-view="Будинок 163 м² біля хвойного лісу, КМ PROцвіт Village">
-          <div class="listing__media slider" data-slider>
-            <div class="slider__track" tabindex="0" role="group" aria-roledescription="слайдер" aria-label="Фото: Будинок у КМ PROцвіт Village">
-              <img src="img/protsiv/01.jpg" alt="Будинок у КМ PROцвіт Village, фото 1" width="960" height="720" loading="lazy">
-              <img src="img/protsiv/02.jpg" alt="Будинок у КМ PROцвіт Village, фото 2" width="960" height="720" loading="lazy">
-              <img src="img/protsiv/03.jpg" alt="Будинок у КМ PROцвіт Village, фото 3" width="960" height="720" loading="lazy">
-              <img src="img/protsiv/04.jpg" alt="Будинок у КМ PROцвіт Village, фото 4" width="960" height="720" loading="lazy">
-              <img src="img/protsiv/05.jpg" alt="Будинок у КМ PROцвіт Village, фото 5" width="960" height="720" loading="lazy">
-              <img src="img/protsiv/06.jpg" alt="Будинок у КМ PROцвіт Village, фото 6" width="960" height="720" loading="lazy">
-              <img src="img/protsiv/07.jpg" alt="Будинок у КМ PROцвіт Village, фото 7" width="960" height="720" loading="lazy">
-            </div>
-            <button class="slider__btn slider__btn--prev" type="button" aria-label="Попереднє фото"><svg aria-hidden="true"><use href="#i-chevron"/></svg></button>
-            <button class="slider__btn slider__btn--next" type="button" aria-label="Наступне фото"><svg aria-hidden="true"><use href="#i-chevron"/></svg></button>
-            <span class="slider__count" aria-live="polite"></span>
-            <span class="slider__progress" aria-hidden="true"></span>
-            <span class="listing__badge">Продаж</span>
-          </div>
-          <div class="listing__body">
-            <h3 class="listing__title">Будинок 163 м² біля хвойного лісу, КМ PROцвіт Village</h3>
-            <p class="listing__facts">163 м² · 4 спальні · 2 поверхи · ділянка 10 соток</p>
-            <p class="listing__addr">
-              <svg aria-hidden="true"><use href="#i-pin"/></svg>
-              с. Проців, вул. Травнева (Бориспільський р-н)
-            </p>
-            <div class="listing__meta">
-              <span>Ціна</span>
-              <strong class="listing__price">244&nbsp;500&nbsp;$</strong>
-            </div>
-            <div class="listing__actions">
-              <a class="btn btn--primary" href="https://t.me/Victoria_PN?text=%D0%94%D0%BE%D0%B1%D1%80%D0%B8%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C%2C%20%D0%92%D1%96%D0%BA%D1%82%D0%BE%D1%80%D1%96%D1%94%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%B4%D0%B8%D0%B2%D0%B8%D1%82%D0%B8%D1%81%D1%8C%20%D0%B1%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA%20163%20%D0%BC%C2%B2%20%D1%83%20%D0%9A%D0%9C%20PRO%D1%86%D0%B2%D1%96%D1%82%20Village%20%28%D1%81.%20%D0%9F%D1%80%D0%BE%D1%86%D1%96%D0%B2%29.%20%D0%9A%D0%BE%D0%BB%D0%B8%20%D0%BC%D0%BE%D0%B6%D0%BD%D0%B0%20%D0%B4%D0%BE%D0%BC%D0%BE%D0%B2%D0%B8%D1%82%D0%B8%D1%81%D1%8C%20%D0%BF%D1%80%D0%BE%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B3%D0%BB%D1%8F%D0%B4%3F" target="_blank" rel="noopener"
-                 data-ask="Добрий день, Вікторіє! Хочу подивитись будинок 163 м² у КМ PROцвіт Village (с. Проців). Коли можна домовитись про перегляд?" data-track="viewing_request">
-                <svg aria-hidden="true"><use href="#i-eye"/></svg>
-                Хочу на перегляд
-              </a>
-              <a class="btn btn--ghost" href="https://rieltor.ua/protsev/houses-sale/view/13211881/" target="_blank" rel="noopener" data-track="listing_link">
-                Дивитись
-                <svg aria-hidden="true"><use href="#i-arrow"/></svg>
-              </a>
-            </div>
-          </div>
-        </article>
-        <article class="listing" data-track-view="Будинок 670 м² з басейном і виходом до озера">
-          <div class="listing__media slider" data-slider>
-            <div class="slider__track" tabindex="0" role="group" aria-roledescription="слайдер" aria-label="Фото: Будинок у с. Підгірці">
-              <img src="img/pidhirtsi/01.jpg" alt="Будинок у с. Підгірці, фото 1" width="960" height="720" loading="lazy">
-              <img src="img/pidhirtsi/02.jpg" alt="Будинок у с. Підгірці, фото 2" width="960" height="720" loading="lazy">
-              <img src="img/pidhirtsi/03.jpg" alt="Будинок у с. Підгірці, фото 3" width="960" height="720" loading="lazy">
-              <img src="img/pidhirtsi/04.jpg" alt="Будинок у с. Підгірці, фото 4" width="960" height="720" loading="lazy">
-              <img src="img/pidhirtsi/05.jpg" alt="Будинок у с. Підгірці, фото 5" width="960" height="720" loading="lazy">
-              <img src="img/pidhirtsi/06.jpg" alt="Будинок у с. Підгірці, фото 6" width="960" height="720" loading="lazy">
-              <img src="img/pidhirtsi/07.jpg" alt="Будинок у с. Підгірці, фото 7" width="960" height="720" loading="lazy">
-            </div>
-            <button class="slider__btn slider__btn--prev" type="button" aria-label="Попереднє фото"><svg aria-hidden="true"><use href="#i-chevron"/></svg></button>
-            <button class="slider__btn slider__btn--next" type="button" aria-label="Наступне фото"><svg aria-hidden="true"><use href="#i-chevron"/></svg></button>
-            <span class="slider__count" aria-live="polite"></span>
-            <span class="slider__progress" aria-hidden="true"></span>
-            <span class="listing__badge">Продаж</span>
-          </div>
-          <div class="listing__body">
-            <h3 class="listing__title">Будинок 670 м² з басейном і виходом до озера</h3>
-            <p class="listing__facts">670 м² · 2 поверхи · ділянка 25 соток · басейн</p>
-            <p class="listing__addr">
-              <svg aria-hidden="true"><use href="#i-pin"/></svg>
-              с. Підгірці, вул. Київська
-            </p>
-            <div class="listing__meta">
-              <span>Ціна</span>
-              <strong class="listing__price">799&nbsp;000&nbsp;$</strong>
-            </div>
-            <div class="listing__actions">
-              <a class="btn btn--primary" href="https://t.me/Victoria_PN?text=%D0%94%D0%BE%D0%B1%D1%80%D0%B8%D0%B9%20%D0%B4%D0%B5%D0%BD%D1%8C%2C%20%D0%92%D1%96%D0%BA%D1%82%D0%BE%D1%80%D1%96%D1%94%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%B4%D0%B8%D0%B2%D0%B8%D1%82%D0%B8%D1%81%D1%8C%20%D0%B1%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA%20670%20%D0%BC%C2%B2%20%D0%B7%20%D0%B1%D0%B0%D1%81%D0%B5%D0%B9%D0%BD%D0%BE%D0%BC%20%D1%83%20%D1%81.%20%D0%9F%D1%96%D0%B4%D0%B3%D1%96%D1%80%D1%86%D1%96.%20%D0%9A%D0%BE%D0%BB%D0%B8%20%D0%BC%D0%BE%D0%B6%D0%BD%D0%B0%20%D0%B4%D0%BE%D0%BC%D0%BE%D0%B2%D0%B8%D1%82%D0%B8%D1%81%D1%8C%20%D0%BF%D1%80%D0%BE%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B3%D0%BB%D1%8F%D0%B4%3F" target="_blank" rel="noopener"
-                 data-ask="Добрий день, Вікторіє! Хочу подивитись будинок 670 м² з басейном у с. Підгірці. Коли можна домовитись про перегляд?" data-track="viewing_request">
-                <svg aria-hidden="true"><use href="#i-eye"/></svg>
-                Хочу на перегляд
-              </a>
-              <a class="btn btn--ghost" href="https://rieltor.ua/podgortsy/houses-sale/view/13211841/" target="_blank" rel="noopener" data-track="listing_link">
-                Дивитись
-                <svg aria-hidden="true"><use href="#i-arrow"/></svg>
-              </a>
-            </div>
-          </div>
-        </article>
-      </div>
-      <div class="strip-nav" data-strip-nav aria-label="Перемикання об'єктів"></div>
     </section>
 
     <!-- ============ ШВИДКИЙ ЗАПИТ ============ -->
@@ -944,30 +630,6 @@
       </ul>
     </section>
 
-    <!-- ============ ЯК Я ПРАЦЮЮ ============ -->
-    <!-- TODO: за потреби відредагуйте назви й описи кроків -->
-    <section aria-labelledby="steps-title" class="reveal">
-      <h2 class="section-title" id="steps-title">Як я працюю</h2>
-      <ol class="steps">
-        <li class="step">
-          <span class="step__num" aria-hidden="true">1</span>
-          <div><h3>Знайомство</h3><p>Дзвінок або повідомлення: обговорюємо ваш запит, бюджет і терміни.</p></div>
-        </li>
-        <li class="step">
-          <span class="step__num" aria-hidden="true">2</span>
-          <div><h3>Підбір</h3><p>Відбираю варіанти, що відповідають запиту, і надсилаю їх вам.</p></div>
-        </li>
-        <li class="step">
-          <span class="step__num" aria-hidden="true">3</span>
-          <div><h3>Перегляди</h3><p>Домовляюсь про покази в зручний для вас час і супроводжую на місці.</p></div>
-        </li>
-        <li class="step">
-          <span class="step__num" aria-hidden="true">4</span>
-          <div><h3>Угода</h3><p>Допомагаю з домовленостями та супроводжую до підписання документів і передачі ключів.</p></div>
-        </li>
-      </ol>
-    </section>
-
     <!-- ============ ПРО МЕНЕ ============ -->
     <section aria-labelledby="about-title" class="reveal">
       <h2 class="section-title" id="about-title">Про мене</h2>
@@ -998,7 +660,7 @@
     <footer>© 2026 Вікторія Боярчук · Київ</footer>
   </main>
 
-  <!-- Шторка з готовим повідомленням: відкривається кнопками «Хочу на перегляд» і швидкими запитами -->
+  <!-- Шторка з готовим повідомленням: відкривається швидкими запитами -->
   <dialog class="sheet" id="ask-sheet" aria-labelledby="sheet-title">
     <form method="dialog" class="sheet__inner">
       <button class="sheet__close" value="close" aria-label="Закрити">
@@ -1068,112 +730,6 @@
       [tg, viber].forEach(function (el) { el.addEventListener('click', function () { setTimeout(function () { sheet.close(); }, 300); }); });
     })();
 
-    // Стрічка об'єктів: крапки-перемикачі
-    document.querySelectorAll('[data-strip]').forEach(function (strip) {
-      var cards = Array.prototype.slice.call(strip.querySelectorAll(':scope > .listing'));
-      var nav = strip.parentNode.querySelector('[data-strip-nav]');
-      if (!nav || cards.length < 2) return;
-      var pad = function () { return parseFloat(getComputedStyle(strip).paddingLeft) || 0; };
-      var dots = cards.map(function (card, i) {
-        var b = document.createElement('button');
-        b.type = 'button';
-        b.setAttribute('aria-label', "Об'єкт " + (i + 1) + ' з ' + cards.length);
-        b.addEventListener('click', function () { strip.scrollTo({ left: card.offsetLeft - pad(), behavior: 'smooth' }); });
-        nav.appendChild(b);
-        return b;
-      });
-      var render = function () {
-        var x = strip.scrollLeft + pad(), best = 0, bestD = Infinity;
-        cards.forEach(function (c, i) { var d = Math.abs(c.offsetLeft - x); if (d < bestD) { bestD = d; best = i; } });
-        // у кінці стрічки — остання картка
-        if (strip.scrollLeft + strip.clientWidth >= strip.scrollWidth - 4) best = cards.length - 1;
-        dots.forEach(function (d, i) { d.setAttribute('aria-current', i === best ? 'true' : 'false'); });
-      };
-      var raf;
-      strip.addEventListener('scroll', function () { cancelAnimationFrame(raf); raf = requestAnimationFrame(render); }, { passive: true });
-      render();
-    });
-
-    // Слайдери фото об'єктів
-    document.querySelectorAll('[data-slider]').forEach(function (root) {
-      var track = root.querySelector('.slider__track');
-      var slides = track.children.length;
-      var count = root.querySelector('.slider__count');
-      var prev = root.querySelector('.slider__btn--prev');
-      var next = root.querySelector('.slider__btn--next');
-      if (slides < 2) { prev.remove(); next.remove(); return; }
-      var current = function () { return Math.round(track.scrollLeft / track.clientWidth); };
-      // Під час плавної прокрутки беремо ціль останнього кліку, щоб швидкі кліки не «губились»
-      var target = 0, lastGo = 0;
-      var base = function () { return Date.now() - lastGo < 700 ? target : current(); };
-      var go = function (i) {
-        var wrap = i < 0 || i >= slides; // з першого на останнє й навпаки — без довгої прокрутки
-        target = (i + slides) % slides; lastGo = Date.now();
-        track.style.scrollBehavior = wrap ? 'auto' : '';
-        track.scrollTo({ left: target * track.clientWidth, behavior: wrap ? 'auto' : 'smooth' });
-      };
-      var render = function () { count.textContent = (current() + 1) + ' / ' + slides; };
-      prev.addEventListener('click', function () { go(base() - 1); });
-      next.addEventListener('click', function () { go(base() + 1); });
-      track.addEventListener('keydown', function (e) {
-        if (e.key === 'ArrowLeft') { e.preventDefault(); go(base() - 1); }
-        if (e.key === 'ArrowRight') { e.preventDefault(); go(base() + 1); }
-      });
-      var raf;
-      track.addEventListener('scroll', function () {
-        cancelAnimationFrame(raf); raf = requestAnimationFrame(render);
-      }, { passive: true });
-      render();
-
-      // Автоперемикання: працює, лише коли картка на екрані; пауза, коли людина сама гортає
-      var DELAY = 3500, RESUME_AFTER = 8000;
-      var progress = root.querySelector('.slider__progress');
-      var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-      var timer = null, resumeT = null, inView = false, hovered = false, held = false;
-      var restartBar = function () {
-        if (!progress) return;
-        progress.classList.remove('is-running'); void progress.offsetWidth;
-        progress.style.animationDuration = DELAY + 'ms';
-        progress.classList.add('is-running');
-      };
-      var stopBar = function () { if (progress) progress.classList.remove('is-running'); };
-      var play = function () {
-        if (timer || held || reduce || !inView || hovered || document.hidden) return;
-        restartBar();
-        timer = setInterval(function () { go(base() + 1); restartBar(); }, DELAY);
-      };
-      var pause = function () { clearInterval(timer); timer = null; stopBar(); };
-      var hold = function () {
-        pause(); held = true; clearTimeout(resumeT);
-        resumeT = setTimeout(function () { held = false; play(); }, RESUME_AFTER);
-      };
-
-      ['pointerdown', 'touchstart', 'wheel', 'keydown', 'click'].forEach(function (ev) {
-        root.addEventListener(ev, hold, { passive: true });
-      });
-      // Наведення мишею (лише на десктопі; на телефоні дотик — це pointerdown вище)
-      root.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') { hovered = true; pause(); } });
-      root.addEventListener('pointerleave', function (e) {
-        if (e.pointerType === 'mouse') { hovered = false; held = false; clearTimeout(resumeT); play(); }
-      });
-      document.addEventListener('visibilitychange', function () { document.hidden ? pause() : play(); });
-
-      if ('IntersectionObserver' in window) {
-        // Трохи заздалегідь довантажуємо всі фото, щоб під час показу не було порожніх кадрів
-        new IntersectionObserver(function (entries, obs) {
-          if (entries[0].isIntersecting) {
-            track.querySelectorAll('img[loading="lazy"]').forEach(function (img) { img.loading = 'eager'; });
-            obs.disconnect();
-          }
-        }, { rootMargin: '400px 0px' }).observe(root);
-
-        new IntersectionObserver(function (entries) {
-          inView = entries[0].isIntersecting;
-          inView ? play() : pause();
-        }, { threshold: 0.6 }).observe(root);
-      }
-    });
-
     (function () {
       document.body.classList.remove('no-js');
       if (!('IntersectionObserver' in window)) {
@@ -1213,14 +769,6 @@
       new IntersectionObserver(function (entries) {
         ctaBtn.classList.toggle('is-pulsing', entries[0].isIntersecting);
       }, { threshold: 0.6 }).observe(document.getElementById('bottom-cta'));
-
-      // Аналітика: який об'єкт людина реально побачила
-      var seen = new IntersectionObserver(function (entries) {
-        entries.forEach(function (e) {
-          if (e.isIntersecting) { track('listing_view', { label: e.target.dataset.trackView }); seen.unobserve(e.target); }
-        });
-      }, { threshold: 0.4 });
-      document.querySelectorAll('[data-track-view]').forEach(function (el) { seen.observe(el); });
     })();
   </script>
 </body>
